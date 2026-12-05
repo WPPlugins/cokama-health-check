@@ -69,6 +69,9 @@ No. It makes no external HTTP requests and collects no analytics.
 
 == Changelog ==
 
+= Directory assets =
+Refreshed plugin directory banner and icons to cokama.com brand greens.
+
 = 1.2.20 =
 * Renamed to Cokama Health Check. Improved file path handling and output escaping.
 * Plugin links now point to cokama.com.
@@ -126,3 +129,4 @@ Updated shared core to 1.0.1 for a faster, lighter disk scan.
 Initial release.
 
 Cokama plugins are made by iWorks Ireland: https://cokama.com/tools/
+
