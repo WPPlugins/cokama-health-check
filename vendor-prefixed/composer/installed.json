@@ -1,0 +1,82 @@
+{
+    "packages": [
+        {
+            "name": "cokama/tools-core",
+            "version": "v1.3.5",
+            "version_normalized": "1.3.5.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/littlegreenman70/cokama-tools-core.git",
+                "reference": "71b423e31a7b2ff3e77942b57032b4a02816a353"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/littlegreenman70/cokama-tools-core/zipball/71b423e31a7b2ff3e77942b57032b4a02816a353",
+                "reference": "71b423e31a7b2ff3e77942b57032b4a02816a353",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "require-dev": {
+                "brain/monkey": "^2.6",
+                "brianhenryie/strauss": "^0.32",
+                "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+                "phpcompatibility/phpcompatibility-wp": "^2.1",
+                "phpstan/phpstan": "^1.11",
+                "phpunit/phpunit": "^9.6",
+                "szepeviktor/phpstan-wordpress": "^1.3",
+                "wp-coding-standards/wpcs": "^3.1",
+                "yoast/phpunit-polyfills": "^2.0"
+            },
+            "time": "2026-12-01T18:42:13+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Cokama\\HealthCheck\\Vendor\\Cokama\\Core\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Cokama\\Core\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "lint": [
+                    "phpcs"
+                ],
+                "analyse": [
+                    "phpstan analyse --memory-limit=512M"
+                ],
+                "test:unit": [
+                    "IWT_TESTSUITE=unit phpunit --testsuite unit"
+                ],
+                "test:integration": [
+                    "IWT_TESTSUITE=integration phpunit --testsuite integration"
+                ],
+                "test": [
+                    "@test:unit",
+                    "@test:integration"
+                ]
+            },
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "iWorks Ireland",
+                    "homepage": "https://cokama.com"
+                }
+            ],
+            "description": "Shared core library for the free Cokama Tools WordPress plugin suite.",
+            "support": {
+                "source": "https://github.com/littlegreenman70/cokama-tools-core/tree/v1.3.5",
+                "issues": "https://github.com/littlegreenman70/cokama-tools-core/issues"
+            },
+            "install-path": "../cokama/tools-core"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

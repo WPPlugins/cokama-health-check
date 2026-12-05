@@ -1,0 +1,38 @@
+/* WP admin `.button` rules can override the HTML hidden attribute. */
+.iwt-toolbar [hidden] {
+	display: none !important;
+}
+
+.cokama-hc-last-checked {
+	color: #646970;
+	margin: 0 0 16px;
+}
+
+.cokama-hc-web-root-risks {
+	margin: 8px 0;
+	padding-left: 1.25em;
+	font-family: Menlo, Consolas, Monaco, monospace;
+	font-size: 12px;
+}
+
+.cokama-hc-scan-source {
+	margin: 0;
+	color: #646970;
+	font-size: 12px;
+}
+
+.cokama-hc-disk-results {
+	margin-top: 8px;
+}
+
+.cokama-hc-tools-card h2 {
+	margin-top: 0;
+}
+
+.cokama-hc-test-email-result {
+	margin-top: 12px;
+}
+
+.cokama-hc-report {
+	margin: 0;
+}
